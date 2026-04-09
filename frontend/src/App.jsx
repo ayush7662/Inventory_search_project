@@ -3,7 +3,7 @@ import SearchBar from "./components/SearchBar";
 import ProductRow from "./components/ProductRow";
 import "./App.css";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "https://inventory-search-project-eta.vercel.app/search";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "https://inventory-search-project-eta.vercel.app";
 
 function App() {
   const [theme, setTheme] = useState("light");

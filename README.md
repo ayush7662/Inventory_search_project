@@ -1,6 +1,10 @@
 # Zeerostock Assignment - Inventory Search API + UI
 
-This project implements **Part A** of the assignment: a full-stack inventory search feature where buyers can filter surplus stock across suppliers.
+This project implements a full-stack inventory search system that enables buyers to filter and discover surplus stock across multiple suppliers.
+It features a React-based frontend with dynamic search filters for product name, category, and price range.
+The backend is built using Node.js and Express, providing RESTful APIs to handle search queries efficiently.
+The system ensures accurate and fast filtering with support for multiple conditions and real-time results display.
+This project demonstrates full-stack development skills, including frontend design, backend API development, and data handling.
 
 ## Tech Stack
 
@@ -12,8 +16,8 @@ This project implements **Part A** of the assignment: a full-stack inventory sea
 ## Features Implemented
 
 - `GET /search` API with optional filters:
-  - `q` (partial product name match)
-  - `category` (exact category match)
+  - `q` 
+  - `category` 
   - `minPrice`
   - `maxPrice`
 - Case-insensitive search for product name and category
@@ -53,7 +57,7 @@ inventory-search-project/
 └── README.md
 ```
 
-## Backend Search Logic (Short Explanation)
+## Backend Search Logic 
 
 `/search` starts from the full inventory list and progressively applies filters only when each query parameter is present.
 
@@ -69,7 +73,7 @@ This approach keeps the endpoint simple, readable, and easy to extend.
 
 For large datasets, I would move inventory into a database and add indexes on:
 
-- `LOWER(product_name)` (or full-text search index)
+- `LOWER(product_name)` 
 - `category`
 - `price`
 
@@ -103,11 +107,6 @@ If needed, set API URL in frontend environment:
 VITE_API_BASE_URL=http://localhost:5000
 ```
 
-## API Example
-
-```http
-GET /search?q=desk&category=Furniture&minPrice=100&maxPrice=500
-```
 
 ## Notes
 

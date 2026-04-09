@@ -1,0 +1,17 @@
+[
+  { "id": 1, "productName": "Ergonomic Chair", "category": "Furniture", "price": 199.99, "supplier": "Global Office" },
+  { "id": 2, "productName": "Standing Desk", "category": "Furniture", "price": 449.5, "supplier": "WorkSpace Plus" },
+  { "id": 3, "productName": "Mechanical Keyboard", "category": "Electronics", "price": 89.99, "supplier": "TechHub" },
+  { "id": 4, "productName": "Wireless Mouse", "category": "Electronics", "price": 34.99, "supplier": "TechHub" },
+  { "id": 5, "productName": "Industrial Gloves", "category": "Safety", "price": 15.75, "supplier": "SafeLine" },
+  { "id": 6, "productName": "Safety Helmet", "category": "Safety", "price": 27.25, "supplier": "SafeLine" },
+  { "id": 7, "productName": "LED Work Light", "category": "Tools", "price": 62.0, "supplier": "ToolMart" },
+  { "id": 8, "productName": "Cordless Drill", "category": "Tools", "price": 129.95, "supplier": "ToolMart" },
+  { "id": 9, "productName": "Packaging Tape", "category": "Warehouse", "price": 4.5, "supplier": "SupplyCo" },
+  { "id": 10, "productName": "Pallet Jack", "category": "Warehouse", "price": 599.0, "supplier": "SupplyCo" },
+  { "id": 11, "productName": "Air Purifier", "category": "Appliances", "price": 249.0, "supplier": "HomeFlow" },
+  { "id": 12, "productName": "Water Dispenser", "category": "Appliances", "price": 179.0, "supplier": "HomeFlow" },
+  { "id": 13, "productName": "Conference Table", "category": "Furniture", "price": 699.99, "supplier": "Global Office" },
+  { "id": 14, "productName": "Noise Cancelling Headset", "category": "Electronics", "price": 149.49, "supplier": "TechHub" },
+  { "id": 15, "productName": "Mobile cover", "category": "Electronics", "price": 249.49, "supplier": "TechHub" }
+]
